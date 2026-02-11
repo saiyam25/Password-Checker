@@ -21,13 +21,13 @@ else:
 print("\nPassword Strength is ", strength)
 
 if length_error:
-    print("- Password should be at least 8 characters long.")
+    print(" Password should be at least 8 characters long.")
 if uppercase_error:
-    print("- Add at least one uppercase letter.")
+    print(" Add at least one uppercase letter.")
 if lowercase_error:
-    print("- Add at least one lowercase letter.")
+    print(" Add at least one lowercase letter.")
 if digits_error:
-    print("- Add at least one number.")
+    print(" Add at least one number.")
 if special_characters:
-    print("- Add at least one special character (@, $, !, etc).")
+    print(" Add at least one special character (@, $, !, etc).")
 
